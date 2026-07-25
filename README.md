@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-**[🔥 View Live Application on Streamlit Cloud](https://movie-recommender-system-raoshmi.streamlit.app/)** | **[💻 Local App](http://localhost:8501)**
+**[🔥 View Live Application on Streamlit Cloud](https://share.streamlit.io/)** | **[💻 Local App](http://localhost:8501)**
 
 Welcome to **Cinematica**, a highly intelligent, content-based Movie Recommendation Engine built organically with Machine Learning and Natural Language Processing. It leverages mathematical cosine similarity algorithms to deduce relationship proximity between thousands of cinematic configurations, wrapped dynamically inside a premium, Netflix-inspired dark-mode interface.
 
