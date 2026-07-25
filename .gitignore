@@ -1,0 +1,24 @@
+# Large dataset files - not needed for deployment (data is pre-processed into .pkl)
+tmdb_5000_movies.csv
+tmdb_5000_credits.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.env
+.venv
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
